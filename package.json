@@ -1,0 +1,56 @@
+{
+  "name": "whatsapp-rest-api-platform",
+  "version": "2.4.0",
+  "description": "WhatsApp Multi-Session REST API Engine with Gemini AI, Print Queue & Real-Time WebSockets",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "migrate": "node database/migrate.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "baileys",
+    "rest-api",
+    "gemini-ai",
+    "print-queue",
+    "shared-hosting",
+    "cpanel"
+  ],
+  "author": "Avinandan Jana",
+  "license": "ISC",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc13",
+    "adm-zip": "^0.5.16",
+    "axios": "^1.7.9",
+    "bcryptjs": "^2.4.3",
+    "cheerio": "^1.0.0",
+    "csv-parser": "^3.0.0",
+    "dotenv": "^16.4.7",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "fuse.js": "^7.5.0",
+    "ioredis": "^5.4.1",
+    "jsonwebtoken": "^9.0.2",
+    "msedge-tts": "^2.0.7",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.12.0",
+    "node-cache": "^5.1.2",
+    "nodemailer": "^10.6.0",
+    "pdf-img-convert": "^1.2.1",
+    "pdf-lib": "^1.17.1",
+    "pdf-parse": "^1.1.1",
+    "pino": "^9.6.0",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.33.5",
+    "swagger-ui-express": "^5.0.1",
+    "swisseph": "^0.5.17",
+    "uuid": "^11.0.5",
+    "ws": "^8.18.0",
+    "xlsx": "^0.18.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

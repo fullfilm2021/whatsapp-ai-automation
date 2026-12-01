@@ -1,0 +1,457 @@
+[
+  {
+    "version": "v2.8.3",
+    "date": "2026-12-01",
+    "category": "improved",
+    "title": "Mandatory WhatsApp Registration Pre-Verification for Broadcasts",
+    "summary": "Made WhatsApp number registration pre-verification permanently mandatory across both the Broadcast UI and backend queue worker to automatically skip unregistered numbers and reduce anti-ban risk.",
+    "highlights": [
+      "Locked 'Verify WhatsApp Registration' as always-on Mandatory in the Broadcast composer",
+      "Enforced mandatory onWhatsApp registration check in broadcast controller, service, and queue worker"
+    ]
+  },
+  {
+    "version": "v2.8.2",
+    "date": "2026-12-01",
+    "category": "fixed",
+    "title": "Sessions Page QR Modal Isolation & Background QR Loop Prevention",
+    "summary": "Prevented background unlinked sessions from automatically popping up the QR Code modal on the Sessions page, and stopped endless Code 408 QR refresh loops until explicitly reconnected.",
+    "highlights": [
+      "Scoped WebSocket qr_update and pairing_code listeners strictly to the active modal target session",
+      "Stopped unlinked sessions from forcing open the QR modal while browsing the Sessions dashboard",
+      "Halted background Code 408 QR timeout loops after 2 expired attempts until user-initiated reconnect"
+    ]
+  },
+  {
+    "version": "v2.8.1",
+    "date": "2026-12-01",
+    "category": "fixed",
+    "title": "Live WhatsApp Web Version Resolution & Code 405 Disconnect Fix",
+    "summary": "Switched WhatsApp Web client version negotiation from static repository defaults to live sw.js revision resolution with caching and smart backoff, eliminating Code 405 connection rejections across linked sessions.",
+    "highlights": [
+      "Resolved live WhatsApp Web client revision using fetchLatestWaWebVersion with direct sw.js fallback",
+      "Added 15-minute version caching and automatic cache invalidation on Code 405 disconnects",
+      "Implemented progressive reconnect backoff to protect linked multi-device sessions from reconnect storms"
+    ]
+  },
+  {
+    "version": "v2.8.0",
+    "date": "2026-12-01",
+    "category": "improved",
+    "title": "Obsidian Cyber-Editorial Landing Page & Studio Perspectives",
+    "summary": "Elevated the platform landing experience with an Obsidian Cyber-Editorial design system, interactive WhatsApp vs Developer Webhook API perspective switcher, animated neural voice waveforms, Enterprise Bento Grid 2.0, and an interactive support ROI calculator.",
+    "highlights": [
+      "Introduced dual-perspective studio switcher toggling between WhatsApp UI and JSON Webhook API terminal",
+      "Added dynamic animated audio waveform player showcasing Edge-TTS multilingual voice synthesis",
+      "Transformed features section into an asymmetric Enterprise Bento Grid 2.0 with intent routing pill previews",
+      "Integrated interactive Support Savings Calculator with live monthly hours and cost estimates",
+      "Added live cluster fleet operational status heartbeat ticker with <150ms avg response time",
+      "Refined mobile Changelog header actions and filter pills preventing viewport clipping on mobile screens"
+    ]
+  },
+  {
+    "version": "v2.7.1",
+    "date": "2026-11-30",
+    "category": "improved",
+    "title": "Dynamic Version Synchronization from Changelog across UI",
+    "summary": "Bound Dashboard header, Sidebar, and Landing page version badges directly to the latest release in changelog.json via reactive useAppVersion hook with direct links to the Changelog.",
+    "highlights": [
+      "Created useAppVersion hook dynamically resolving the latest version from changelog.json",
+      "Synchronized Dashboard header and Sidebar badges from outdated v2.4.0 to active v2.7.x",
+      "Made all platform version badges clickable direct shortcuts to the Changelog page"
+    ]
+  },
+  {
+    "version": "v2.7.0",
+    "date": "2026-11-30",
+    "category": "improved",
+    "title": "Public SaaS Feature Matrix & Internal Admin Feature Removal",
+    "summary": "Streamlined the public landing page to focus strictly on universal customer-facing capabilities (Automated Lead Capture, Smart CRM, and 24/7 Autonomous Support) by removing references to internal administrative utilities.",
+    "highlights": [
+      "Replaced internal utility cards with Automated Lead Capture & CRM and 24/7 Round-the-Clock Support",
+      "Updated feature matrix and plan checklist to reflect universal multi-tenant SaaS value",
+      "Preserved administrative tools strictly within authorized dashboard views"
+    ]
+  },
+  {
+    "version": "v2.6.9",
+    "date": "2026-11-30",
+    "category": "improved",
+    "title": "English Live Chat Simulation & Generic SaaS AI Assistant Branding",
+    "summary": "Updated the interactive WhatsApp live demo on the landing page to full English copy, renamed the demo agent to 'WA Platform AI Assistant', and updated interactive AI responses.",
+    "highlights": [
+      "Replaced local mock messages with professional English customer support and PDF catalog automation copy",
+      "Renamed the simulated live chat agent to 'WA Platform AI Assistant'",
+      "Updated dynamic responses and input placeholder to English"
+    ]
+  },
+  {
+    "version": "v2.6.8",
+    "date": "2026-11-30",
+    "category": "improved",
+    "title": "Connected Vertical Timeline Spine & Branch Connectors for Changelog",
+    "summary": "Replaced detached, floating timeline nodes with an explicit continuous gradient timeline spine, horizontal card connector branches, and animated pulse aura for the latest release.",
+    "highlights": [
+      "Added continuous vertical gradient spine connecting all release nodes seamlessly",
+      "Introduced horizontal branch lines bridging the timeline rail directly into update cards",
+      "Added interactive hover scaling and aura pulse on latest release marker"
+    ]
+  },
+  {
+    "version": "v2.6.7",
+    "date": "2026-11-30",
+    "category": "fixed",
+    "title": "Mobile Viewport Overflow & Navbar Action Responsive Layout",
+    "summary": "Resolved mobile horizontal viewport overflow by adding strict overflow-x containment, responsive 2-tier navbar actions (compact on mobile with full actions in drawer), mobile-web-app-capable meta tag, and responsive pricing currency toggle.",
+    "highlights": [
+      "Fixed horizontal clipping on iPhone and Android mobile viewport emulation",
+      "Restructured top navbar actions with compact mobile controls and full drawer buttons",
+      "Added standard mobile-web-app-capable meta tag resolving Chrome deprecation notice",
+      "Converted pricing country switch to responsive 2-column grid preventing horizontal spill"
+    ]
+  },
+  {
+    "version": "v2.6.6",
+    "date": "2026-11-30",
+    "category": "improved",
+    "title": "Mobile-Native Ergonomics & UI/UX Pro Max Landing Optimizations",
+    "summary": "Elevated the landing page with mobile-native touch feedback, 44px minimum tap targets, iOS Safari zoom protection, safe-area inset handling for cutouts, overscroll containment on live chat, and a sticky comparison table column.",
+    "highlights": [
+      "Optimized touch ergonomics with 44px tap targets, active scale feedback, and manipulation touch-action",
+      "Added viewport-fit=cover and safe-area insets for modern mobile edge-to-edge displays",
+      "Enhanced live chat simulation with overscroll containment and auto-zoom prevention",
+      "Enabled sticky feature column and horizontal swipe indicator on mobile comparison matrix"
+    ]
+  },
+  {
+    "version": "v2.6.5",
+    "date": "2026-11-30",
+    "category": "improved",
+    "title": "Clean Centered Changelog Filter & Search Controls Layout",
+    "summary": "Refined the Changelog header controls into a balanced stacked layout with a centered search bar and a single-row segmented category pill bar, preventing multi-line wrapping.",
+    "highlights": [
+      "Separated search input and filter controls into a stacked centered layout",
+      "Eliminated awkward line breaks on category filter pills with whitespace-nowrap",
+      "Added 1-click search clear button"
+    ]
+  },
+  {
+    "version": "v2.6.4",
+    "date": "2026-11-30",
+    "category": "fixed",
+    "title": "Changelog JSON Endpoint & Multi-Origin Asset Synchronization",
+    "summary": "Fixed 404 response on changelog.json by providing direct server endpoints and bundling changelog data directly with Vite static distributions.",
+    "highlights": [
+      "Configured direct Express handlers for /changelog.json and /v2/changelog.json",
+      "Added multi-origin fallback loader in React Changelog component",
+      "Synchronized changelog.json across frontend static distributions"
+    ]
+  },
+  {
+    "version": "v2.6.3",
+    "date": "2026-11-30",
+    "category": "new",
+    "title": "Interactive React Changelog Page & Polished Landing Navbar Action Suite",
+    "summary": "Introduced a dedicated modern React Changelog interface with real-time category filtering, search, and release timelines. Completely redesigned the top navbar action button suite with balanced geometry, mobile drawer support, and dynamic session-aware state.",
+    "highlights": [
+      "Launched modern React Changelog page (/v2/changelog) with search and category filtering",
+      "Redesigned navbar button pair with matching pill geometry, icons, and dynamic dashboard links",
+      "Added mobile navigation drawer ensuring seamless browsing on smartphones"
+    ]
+  },
+  {
+    "version": "v2.6.2",
+    "date": "2026-11-30",
+    "category": "improved",
+    "title": "Full-Featured Modern React Landing Page Matching Classic Design",
+    "summary": "Completed redesign of /v2/landing to fully incorporate all elements from the classic design: 2-column hero with interactive WhatsApp chat mockup, audio voice notes, currency switchers, 3-step timeline, 8 enterprise feature cards, market comparison matrix, and FAQ accordion.",
+    "highlights": [
+      "Integrated 2-column hero with live interactive WhatsApp Gemini AI simulation and audio voice notes",
+      "Added India (INR) and Bangladesh/Global (USD) currency toggle for transparent pricing",
+      "Embedded 3-step setup timeline, 8 enterprise capability cards, and 8-point market comparison matrix"
+    ]
+  },
+  {
+    "version": "v2.6.1",
+    "date": "2026-11-30",
+    "category": "improved",
+    "title": "Smart Landing Page Routing for Root Domain Visitors",
+    "summary": "Configured seamless landing page delivery for all root domain visitors and unauthenticated sessions, allowing instant access to product features, pricing, and demo.",
+    "highlights": [
+      "Configured root domain traffic to instantly land on the modern React v2 Landing Page",
+      "Added smart RootRoute guard directing authenticated users to dashboard and visitors to landing"
+    ]
+  },
+  {
+    "version": "v2.6.0",
+    "date": "2026-11-30",
+    "category": "improved",
+    "title": "Complete Migration to Modern React v2 SPA & Decommissioning of Legacy Frontend",
+    "summary": "Completed platform-wide migration to the modern React 19 + Vite SPA interface. All legacy frontend routes, bookmarks, and links now seamlessly redirect to v2 with zero broken links.",
+    "highlights": [
+      "Decommissioned legacy static v1 templates in favor of high-performance React SPA",
+      "Configured universal 301/302 redirects ensuring all incoming traffic lands seamlessly on v2",
+      "Preserved public changelog and documentation access with instant responsive rendering"
+    ]
+  },
+  {
+    "version": "v2.5.9",
+    "date": "2026-11-30",
+    "category": "improved",
+    "title": "Automated yt-dlp Self-Healing & Daily Auto-Updater Engine",
+    "summary": "Configured automated system cron and smart in-app self-healing updater for media extractors to continuously stay synchronized with upstream video platform changes.",
+    "highlights": [
+      "Configured daily 4:00 AM system cron ensuring extractor libraries stay up to date",
+      "Added smart self-healing background update trigger on extraction challenge errors"
+    ]
+  },
+  {
+    "version": "v2.5.8",
+    "date": "2026-11-30",
+    "category": "fixed",
+    "title": "Duplicate Session Reconnection Protection & Query Optimization",
+    "summary": "Fixed infinite reconnect loops when duplicate phone sessions exist and optimized live chat AI pause queries to eliminate redundant DDL execution.",
+    "highlights": [
+      "Eliminated socket reconnect thrashing when multiple sessions share a phone number",
+      "Prevented redundant database schema checks on live chat AI pause toggling"
+    ]
+  },
+  {
+    "version": "v2.5.7",
+    "date": "2026-11-28",
+    "category": "new",
+    "title": "Head-to-Head Market Comparison Table Added to Landing Page & PDF",
+    "summary": "Added an 8-point comprehensive market comparison matrix comparing wa.tvgo.buzz against official Meta BSPs (Wati, AiSensy) and global APIs across pricing, AI capabilities, and anti-ban safeguards.",
+    "highlights": [
+      "Added high-converting competitor comparison section to /landing, /v2, and the official PDF catalogue",
+      "Highlights zero per-message markup, built-in Gemini 3.5/3.8 Flash AI, PDF RAG, and 10s QR setup"
+    ]
+  },
+  {
+    "version": "v2.5.6",
+    "date": "2026-11-28",
+    "category": "improved",
+    "title": "Max 5 WhatsApp Session Limit Guard Per Account",
+    "summary": "Implemented a strict maximum 5-session security and resource limit per account across session creation and ZIP imports to guarantee server stability.",
+    "highlights": [
+      "Enforced server-side quota check preventing accounts from exceeding 5 WhatsApp sessions",
+      "Added live session usage counter and button limit guard to the /v2 Sessions dashboard"
+    ]
+  },
+  {
+    "version": "v2.5.5",
+    "date": "2026-11-28",
+    "category": "new",
+    "title": "Official Product & Solutions Catalogue PDF Launched",
+    "summary": "Designed and released a stylish 4-page official Promotional Product Catalogue PDF detailing platform capabilities, Gemini 3.5/3.8 Flash AI, Anti-Ban broadcasts, REST API, industry use cases, and pricing.",
+    "highlights": [
+      "High-resolution 4-page executive brochure available directly at /TVGO_WhatsApp_AI_Platform_Catalogue.pdf",
+      "Comprehensive coverage of Gemini AI, Anti-Ban Smart Broadcast, CRM Webhooks, and Meta API cost comparison"
+    ]
+  },
+  {
+    "version": "v2.5.4",
+    "date": "2026-11-28",
+    "category": "improved",
+    "title": "Hybrid Redis + Memory Persistence for AI Chat Sleep Mode",
+    "summary": "Upgraded the 10-minute AI Smart Sleep Mode to persist across server restarts via Redis with automatic in-memory fallback for zero downtime.",
+    "highlights": [
+      "10-minute sleep timers now survive server reloads and restarts via Redis TTL",
+      "Automatic in-memory fallback ensures zero errors even if Redis is unavailable"
+    ]
+  },
+  {
+    "version": "v2.5.3",
+    "date": "2026-11-28",
+    "category": "improved",
+    "title": "Complete A-to-Z User Guide (/v2/guide) Overhaul",
+    "summary": "Updated the /v2/guide handbook with full instructions for Multi-Agent Human Handoff, AI 10-Minute Smart Sleep Mode, Duplicate Number Guard, Broadcast Anti-Ban rules, REST API Quickstart, and Changelog links.",
+    "highlights": [
+      "Added dedicated sections for Human Agent Handoff, Smart Sleep Mode, and Duplicate Number Guard",
+      "Added REST API Quickstart & direct links to /v2/api-docs and /changelog",
+      "Updated Gemini free-tier quota notes and Broadcast Anti-Ban step-by-step guidance"
+    ]
+  },
+  {
+    "version": "v2.5.2",
+    "date": "2026-11-28",
+    "category": "improved",
+    "title": "International Pro Plan Pricing Update ($5 USD / mo)",
+    "summary": "Updated international Monthly Pro pricing across the landing page, registration, dashboard, and Knowledge Base from $3.50 to $5 USD/month.",
+    "highlights": [
+      "Updated international Pro pricing to $5 USD/month (India remains ₹299/month)"
+    ]
+  },
+  {
+    "version": "v2.5.1",
+    "date": "2026-11-28",
+    "category": "improved",
+    "title": "Broadcast UI Offline Session Guard & Anti-Ban Delay Warnings",
+    "summary": "Updated the /v2 Broadcast builder to disable offline WhatsApp sessions from selection and display real-time anti-ban delay warnings when intervals are set below 5 seconds.",
+    "highlights": [
+      "Offline sessions are clearly marked OFFLINE • RECONNECT and cannot be accidentally queued",
+      "Real-time warning for unsafe delays (< 5s) plus built-in Anti-Ban delivery tips"
+    ]
+  },
+  {
+    "version": "v2.5.0",
+    "date": "2026-11-28",
+    "category": "fixed",
+    "title": "Duplicate WhatsApp Number Guard (Zero Double Replies)",
+    "summary": "Automatically detects if the same WhatsApp phone number is connected across multiple sessions and disconnects the older duplicate session so customers never receive double AI replies.",
+    "highlights": [
+      "Prevents the same WhatsApp number from running simultaneously in two sessions",
+      "Eliminates duplicate bot replies when a number is re-linked to a new session"
+    ]
+  },
+  {
+    "version": "v2.4.9",
+    "date": "2026-11-28",
+    "category": "new",
+    "title": "AI-Driven 10-Minute Smart Chat Sleep Mode",
+    "summary": "The main Gemini AI chat model now automatically detects when a customer asks to stop messaging or replies 'don't msg me', sends one polite apology, and pauses automated replies for 10 minutes without permanently blocking future inquiries.",
+    "highlights": [
+      "Main Gemini chat model decides when to pause replies via pause_chat_for_user",
+      "Prevents repetitive back-and-forth apologies while keeping future customer inquiries active after 10 minutes"
+    ]
+  },
+  {
+    "version": "v2.4.8",
+    "date": "2026-11-28",
+    "category": "improved",
+    "title": "Pre-Flight Connected Session Guard for Broadcasts",
+    "summary": "Broadcast campaigns now verify live WhatsApp socket connectivity before queuing, automatically skipping disconnected sessions in multi-session rotation and preventing doomed campaigns.",
+    "highlights": [
+      "Automatically excludes disconnected or logged-out sessions from multi-session rotation",
+      "Returns an immediate clear error if no connected WhatsApp session is available"
+    ]
+  },
+  {
+    "version": "v2.4.7",
+    "date": "2026-11-28",
+    "category": "new",
+    "title": "Interactive Multilingual Landing Demo & 3-Step Onboarding Checklist",
+    "summary": "Added a live English/Hindi/Bengali chat demo switcher on the homepage and a smart 3-step Quick Start setup checklist in the /v2 dashboard for new accounts.",
+    "highlights": [
+      "Switch between English (Business), Hindi (Support), and Bengali (Education) demos on the landing page",
+      "Smart 3-step Quick Start guide in /v2 Dashboard tracks WhatsApp connection, AI setup, and Human Agent handoff"
+    ]
+  },
+  {
+    "version": "v2.4.6",
+    "date": "2026-11-28",
+    "category": "improved",
+    "title": "Broadcast API Payload Compatibility & Route Hardening",
+    "summary": "Improved POST /api/broadcast/send to accept simplified API Docs fields (message, delayMin, delayMax) and enforced admin-only access on internal job alert endpoints.",
+    "highlights": [
+      "POST /api/broadcast/send now accepts message, delayMin, and delayMax directly with automatic title fallback",
+      "Strengthened tenant isolation by restricting internal job alert subscriber routes to admin accounts"
+    ]
+  },
+  {
+    "version": "v2.4.5",
+    "date": "2026-11-28",
+    "category": "fixed",
+    "title": "Full /v2/api-docs Endpoint Parity & Parameter Compatibility",
+    "summary": "Aligned backend REST API routes and request parameters with /v2/api-docs so every documented endpoint works seamlessly from external apps and live API runners.",
+    "highlights": [
+      "Added POST /api/messages/send alias alongside /send-text",
+      "Added phoneNumber and phone parameter aliases in POST /api/contacts/check-number",
+      "Added /sessions/:sessionId/restart, /broadcast/send, and /knowledge-base/query route aliases"
+    ]
+  },
+  {
+    "version": "v2.4.4",
+    "date": "2026-11-28",
+    "category": "improved",
+    "title": "Security Hardening, CORS Origin Protection & Brand Refresh",
+    "summary": "Tightened dashboard CORS origin controls, enforced fail-fast production secret validation, and refreshed the public brand header and Gemini 3.5 / 3.8 model showcase.",
+    "highlights": [
+      "Dashboard routes now restrict CORS to trusted application origins",
+      "Enforced strict production validation for JWT & application secrets",
+      "Upgraded navigation brand header and updated Gemini 3.5 / 3.8 showcase"
+    ]
+  },
+  {
+    "version": "v2.4.3",
+    "date": "2026-11-28",
+    "category": "improved",
+    "title": "Automated Temp Media & Log Retention Cleanup",
+    "summary": "Added a 12-hour automated retention worker to keep server storage lean and database queries fast by purging expired temporary files and old operational logs.",
+    "highlights": [
+      "Automatically removes temporary uploads & TTS audio caches older than 3 days",
+      "Trims completed/failed queue jobs and webhook logs older than 30 days",
+      "Maintains clean disk utilization without manual server intervention"
+    ]
+  },
+  {
+    "version": "v2.4.2",
+    "date": "2026-11-28",
+    "category": "fixed",
+    "title": "Strict Multi-Tenant Isolation for Message Interceptors",
+    "summary": "Isolated all regional utility command interceptors and contextual engines strictly to admin sessions so external business bots never misinterpret customer order IDs, tracking codes, or reference numbers.",
+    "highlights": [
+      "Prevented 3-letter + 7-digit customer/order IDs from triggering regional lookups",
+      "Clean, uninterrupted AI routing for all standard SaaS tenant sessions"
+    ]
+  },
+  {
+    "version": "v2.4.1",
+    "date": "2026-11-28",
+    "category": "fixed",
+    "title": "Multilingual Accuracy for Non-Admin Sessions (Voice, Search & Media)",
+    "summary": "Eliminated hardcoded Bengali prompts and fallbacks for standard business sessions so voice notes, web link summaries, live search replies, and image responses strictly follow each customer's language or your business prompt.",
+    "highlights": [
+      "Voice note, Jina Web Reader, and Live Search prompts now dynamically match the user's language",
+      "Neutral English fallback for captionless images in non-admin sessions",
+      "Short greetings ('Hi', 'Demo', emojis) default to your custom persona language or English"
+    ]
+  },
+  {
+    "version": "v2.4.0",
+    "date": "2026-11-28",
+    "category": "new",
+    "title": "Per-Session Human Agent WhatsApp Handoff (Multi-Number)",
+    "summary": "Configure one or multiple comma-separated Human Agent WhatsApp numbers per session. When a customer requests a human or shares key lead requirements, the AI sends a complete structured briefing to all configured agents without pausing the live chat.",
+    "highlights": [
+      "Supports single or multiple comma-separated WhatsApp numbers per session",
+      "Main chat AI decides when to notify agents based on conversation context",
+      "Customer chat stays active with zero interruption"
+    ]
+  },
+  {
+    "version": "v2.3.2",
+    "date": "2026-11-28",
+    "category": "improved",
+    "title": "Cleaner Multi-Tenant AI Tool Isolation & Token Optimization",
+    "summary": "Removed irrelevant regional utility tools from standard tenant sessions so business bots stay strictly focused on your custom prompt, Knowledge Base, and Human Handoff — saving ~1,500+ input tokens per message.",
+    "highlights": [
+      "Eliminates accidental tool triggers on customer DOB, IDs, or addresses",
+      "Faster AI response times and lower TPM consumption on single-key accounts"
+    ]
+  },
+  {
+    "version": "v2.3.1",
+    "date": "2026-11-26",
+    "category": "fixed",
+    "title": "AI Response Completeness & Language Memory in Reminders",
+    "summary": "Resolved mid-sentence AI response truncation and updated automated AI reminders to respect each customer's preferred language stored in chat memory.",
+    "highlights": [
+      "Automatic finish-reason retry and multi-part response joining",
+      "AI reminders now reply in the user's preferred language from chat memory",
+      "Standardized missed-call auto-reply alerts to clear English"
+    ]
+  },
+  {
+    "version": "v2.3.0",
+    "date": "2026-11-20",
+    "category": "new",
+    "title": "PDF Vector Knowledge Base (RAG) & Neural Voice Notes (TTS)",
+    "summary": "Upload business PDFs, brochures, and price lists to power accurate RAG-backed WhatsApp replies, alongside natural multilingual voice note generation.",
+    "highlights": [
+      "Semantic vector search across uploaded PDF & text documents",
+      "Supports English, Bengali, and Hindi responses",
+      "Dashboard v2 React interface available at /v2"
+    ]
+  }
+]

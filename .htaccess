@@ -1,0 +1,14 @@
+# DO NOT REMOVE. CLOUDLINUX PASSENGER CONFIGURATION BEGIN
+PassengerAppRoot "/home/avinanda/wa"
+PassengerBaseURI "/"
+PassengerNodejs "/home/avinanda/nodevenv/wa/22/bin/node"
+PassengerAppType node
+PassengerStartupFile app.js
+PassengerMaxInstances 1
+PassengerMinInstances 1
+PassengerPoolIdleTime 0
+PassengerMaxRequests 0
+# DO NOT REMOVE. CLOUDLINUX PASSENGER CONFIGURATION END
+<IfModule Litespeed>
+</IfModule>
+# DO NOT REMOVE OR MODIFY. CLOUDLINUX ENV VARS CONFIGURATION END

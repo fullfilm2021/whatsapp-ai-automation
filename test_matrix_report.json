@@ -1,0 +1,1375 @@
+{
+  "total": 106,
+  "passed": 104,
+  "failed": 2,
+  "categories": {
+    "District_Recognition_EN": {
+      "total": 25,
+      "passed": 25,
+      "failed": 0,
+      "tests": [
+        {
+          "name": "Bankura (01) English",
+          "passed": true,
+          "details": {
+            "input": "Bankura mouza map 1",
+            "got": "Bankura"
+          }
+        },
+        {
+          "name": "Purba Bardhaman (02) English",
+          "passed": true,
+          "details": {
+            "input": "Purba Bardhaman mouza map 1",
+            "got": "Purba Bardhaman"
+          }
+        },
+        {
+          "name": "Birbhum (03) English",
+          "passed": true,
+          "details": {
+            "input": "Birbhum mouza map 1",
+            "got": "Birbhum"
+          }
+        },
+        {
+          "name": "Darjeeling (04) English",
+          "passed": true,
+          "details": {
+            "input": "Darjeeling mouza map 1",
+            "got": "Darjeeling"
+          }
+        },
+        {
+          "name": "Howrah (05) English",
+          "passed": true,
+          "details": {
+            "input": "Howrah mouza map 1",
+            "got": "Howrah"
+          }
+        },
+        {
+          "name": "Hooghly (06) English",
+          "passed": true,
+          "details": {
+            "input": "Hooghly mouza map 1",
+            "got": "Hooghly"
+          }
+        },
+        {
+          "name": "Jalpaiguri (07) English",
+          "passed": true,
+          "details": {
+            "input": "Jalpaiguri mouza map 1",
+            "got": "Jalpaiguri"
+          }
+        },
+        {
+          "name": "Cooch Behar (08) English",
+          "passed": true,
+          "details": {
+            "input": "Cooch Behar mouza map 1",
+            "got": "Cooch Behar"
+          }
+        },
+        {
+          "name": "Malda (09) English",
+          "passed": true,
+          "details": {
+            "input": "Malda mouza map 1",
+            "got": "Malda"
+          }
+        },
+        {
+          "name": "Paschim Medinipur (10) English",
+          "passed": true,
+          "details": {
+            "input": "Paschim Medinipur mouza map 1",
+            "got": "Paschim Medinipur"
+          }
+        },
+        {
+          "name": "Purba Medinipur (11) English",
+          "passed": true,
+          "details": {
+            "input": "Purba Medinipur mouza map 1",
+            "got": "Purba Medinipur"
+          }
+        },
+        {
+          "name": "Murshidabad (12) English",
+          "passed": true,
+          "details": {
+            "input": "Murshidabad mouza map 1",
+            "got": "Murshidabad"
+          }
+        },
+        {
+          "name": "Nadia (13) English",
+          "passed": true,
+          "details": {
+            "input": "Nadia mouza map 1",
+            "got": "Nadia"
+          }
+        },
+        {
+          "name": "Purulia (14) English",
+          "passed": true,
+          "details": {
+            "input": "Purulia mouza map 1",
+            "got": "Purulia"
+          }
+        },
+        {
+          "name": "North 24 Parganas (15) English",
+          "passed": true,
+          "details": {
+            "input": "North 24 Parganas mouza map 1",
+            "got": "North 24 Parganas"
+          }
+        },
+        {
+          "name": "South 24 Parganas (16) English",
+          "passed": true,
+          "details": {
+            "input": "South 24 Parganas mouza map 1",
+            "got": "South 24 Parganas"
+          }
+        },
+        {
+          "name": "Dakshin Dinajpur (17) English",
+          "passed": true,
+          "details": {
+            "input": "Dakshin Dinajpur mouza map 1",
+            "got": "Dakshin Dinajpur"
+          }
+        },
+        {
+          "name": "Uttar Dinajpur (18) English",
+          "passed": true,
+          "details": {
+            "input": "Uttar Dinajpur mouza map 1",
+            "got": "Uttar Dinajpur"
+          }
+        },
+        {
+          "name": "Alipurduar (20) English",
+          "passed": true,
+          "details": {
+            "input": "Alipurduar mouza map 1",
+            "got": "Alipurduar"
+          }
+        },
+        {
+          "name": "Kalimpong (21) English",
+          "passed": true,
+          "details": {
+            "input": "Kalimpong mouza map 1",
+            "got": "Kalimpong"
+          }
+        },
+        {
+          "name": "Jhargram (22) English",
+          "passed": true,
+          "details": {
+            "input": "Jhargram mouza map 1",
+            "got": "Jhargram"
+          }
+        },
+        {
+          "name": "Paschim Bardhaman (23) English",
+          "passed": true,
+          "details": {
+            "input": "Paschim Bardhaman mouza map 1",
+            "got": "Paschim Bardhaman"
+          }
+        },
+        {
+          "name": "Bardhaman (undefined) English",
+          "passed": true,
+          "details": {
+            "input": "Bardhaman mouza map 1",
+            "got": "Bardhaman"
+          }
+        },
+        {
+          "name": "24 Parganas (undefined) English",
+          "passed": true,
+          "details": {
+            "input": "24 Parganas mouza map 1",
+            "got": "24 Parganas"
+          }
+        },
+        {
+          "name": "Medinipur (undefined) English",
+          "passed": true,
+          "details": {
+            "input": "Medinipur mouza map 1",
+            "got": "Medinipur"
+          }
+        }
+      ]
+    },
+    "District_Recognition_BN": {
+      "total": 25,
+      "passed": 25,
+      "failed": 0,
+      "tests": [
+        {
+          "name": "Bankura Bengali (বাঁকুড়া)",
+          "passed": true,
+          "details": {
+            "input": "বাঁকুড়া জেলার মৌজা ম্যাপ ১",
+            "got": "Bankura"
+          }
+        },
+        {
+          "name": "Purba Bardhaman Bengali (পূর্ব বর্ধমান)",
+          "passed": true,
+          "details": {
+            "input": "পূর্ব বর্ধমান জেলার মৌজা ম্যাপ ১",
+            "got": "Purba Bardhaman"
+          }
+        },
+        {
+          "name": "Birbhum Bengali (বীরভূম)",
+          "passed": true,
+          "details": {
+            "input": "বীরভূম জেলার মৌজা ম্যাপ ১",
+            "got": "Birbhum"
+          }
+        },
+        {
+          "name": "Darjeeling Bengali (দার্জিলিং)",
+          "passed": true,
+          "details": {
+            "input": "দার্জিলিং জেলার মৌজা ম্যাপ ১",
+            "got": "Darjeeling"
+          }
+        },
+        {
+          "name": "Howrah Bengali (হাওড়া)",
+          "passed": true,
+          "details": {
+            "input": "হাওড়া জেলার মৌজা ম্যাপ ১",
+            "got": "Howrah"
+          }
+        },
+        {
+          "name": "Hooghly Bengali (হুগলী)",
+          "passed": true,
+          "details": {
+            "input": "হুগলী জেলার মৌজা ম্যাপ ১",
+            "got": "Hooghly"
+          }
+        },
+        {
+          "name": "Jalpaiguri Bengali (জলপাইগুড়ি)",
+          "passed": true,
+          "details": {
+            "input": "জলপাইগুড়ি জেলার মৌজা ম্যাপ ১",
+            "got": "Jalpaiguri"
+          }
+        },
+        {
+          "name": "Cooch Behar Bengali (কোচবিহার)",
+          "passed": true,
+          "details": {
+            "input": "কোচবিহার জেলার মৌজা ম্যাপ ১",
+            "got": "Cooch Behar"
+          }
+        },
+        {
+          "name": "Malda Bengali (মালদা)",
+          "passed": true,
+          "details": {
+            "input": "মালদা জেলার মৌজা ম্যাপ ১",
+            "got": "Malda"
+          }
+        },
+        {
+          "name": "Paschim Medinipur Bengali (পশ্চিম মেদিনীপুর)",
+          "passed": true,
+          "details": {
+            "input": "পশ্চিম মেদিনীপুর জেলার মৌজা ম্যাপ ১",
+            "got": "Paschim Medinipur"
+          }
+        },
+        {
+          "name": "Purba Medinipur Bengali (পূর্ব মেদিনীপুর)",
+          "passed": true,
+          "details": {
+            "input": "পূর্ব মেদিনীপুর জেলার মৌজা ম্যাপ ১",
+            "got": "Purba Medinipur"
+          }
+        },
+        {
+          "name": "Murshidabad Bengali (মুর্শিদাবাদ)",
+          "passed": true,
+          "details": {
+            "input": "মুর্শিদাবাদ জেলার মৌজা ম্যাপ ১",
+            "got": "Murshidabad"
+          }
+        },
+        {
+          "name": "Nadia Bengali (নদীয়া)",
+          "passed": true,
+          "details": {
+            "input": "নদীয়া জেলার মৌজা ম্যাপ ১",
+            "got": "Nadia"
+          }
+        },
+        {
+          "name": "Purulia Bengali (পুরুলিয়া)",
+          "passed": true,
+          "details": {
+            "input": "পুরুলিয়া জেলার মৌজা ম্যাপ ১",
+            "got": "Purulia"
+          }
+        },
+        {
+          "name": "North 24 Parganas Bengali (উত্তর ২৪ পরগনা)",
+          "passed": true,
+          "details": {
+            "input": "উত্তর ২৪ পরগনা জেলার মৌজা ম্যাপ ১",
+            "got": "North 24 Parganas"
+          }
+        },
+        {
+          "name": "South 24 Parganas Bengali (দক্ষিণ ২৪ পরগনা)",
+          "passed": true,
+          "details": {
+            "input": "দক্ষিণ ২৪ পরগনা জেলার মৌজা ম্যাপ ১",
+            "got": "South 24 Parganas"
+          }
+        },
+        {
+          "name": "Dakshin Dinajpur Bengali (দক্ষিণ দিনাজপুর)",
+          "passed": true,
+          "details": {
+            "input": "দক্ষিণ দিনাজপুর জেলার মৌজা ম্যাপ ১",
+            "got": "Dakshin Dinajpur"
+          }
+        },
+        {
+          "name": "Uttar Dinajpur Bengali (উত্তর দিনাজপুর)",
+          "passed": true,
+          "details": {
+            "input": "উত্তর দিনাজপুর জেলার মৌজা ম্যাপ ১",
+            "got": "Uttar Dinajpur"
+          }
+        },
+        {
+          "name": "Alipurduar Bengali (আলিপুরদুয়ার)",
+          "passed": true,
+          "details": {
+            "input": "আলিপুরদুয়ার জেলার মৌজা ম্যাপ ১",
+            "got": "Alipurduar"
+          }
+        },
+        {
+          "name": "Kalimpong Bengali (কালিম্পং)",
+          "passed": true,
+          "details": {
+            "input": "কালিম্পং জেলার মৌজা ম্যাপ ১",
+            "got": "Kalimpong"
+          }
+        },
+        {
+          "name": "Jhargram Bengali (ঝাড়গ্রাম)",
+          "passed": true,
+          "details": {
+            "input": "ঝাড়গ্রাম জেলার মৌজা ম্যাপ ১",
+            "got": "Jhargram"
+          }
+        },
+        {
+          "name": "Paschim Bardhaman Bengali (পশ্চিম বর্ধমান)",
+          "passed": true,
+          "details": {
+            "input": "পশ্চিম বর্ধমান জেলার মৌজা ম্যাপ ১",
+            "got": "Paschim Bardhaman"
+          }
+        },
+        {
+          "name": "Bardhaman Bengali (বর্ধমান)",
+          "passed": true,
+          "details": {
+            "input": "বর্ধমান জেলার মৌজা ম্যাপ ১",
+            "got": "Bardhaman"
+          }
+        },
+        {
+          "name": "24 Parganas Bengali (২৪ পরগনা)",
+          "passed": true,
+          "details": {
+            "input": "২৪ পরগনা জেলার মৌজা ম্যাপ ১",
+            "got": "24 Parganas"
+          }
+        },
+        {
+          "name": "Medinipur Bengali (মেদিনীপুর)",
+          "passed": true,
+          "details": {
+            "input": "মেদিনীপুর জেলার মৌজা ম্যাপ ১",
+            "got": "Medinipur"
+          }
+        }
+      ]
+    },
+    "Block_Extraction_Matrix": {
+      "total": 30,
+      "passed": 30,
+      "failed": 0,
+      "tests": [
+        {
+          "name": "HILI (DAKSHIN DINAJPUR)",
+          "passed": true,
+          "details": {
+            "input": "Mouza map hili 18",
+            "got": {
+              "block": "HILI",
+              "dist": "DAKSHIN DINAJPUR",
+              "mouza": "18"
+            },
+            "expected": {
+              "block": "HILI",
+              "dist": "DAKSHIN DINAJPUR",
+              "mouza": "18"
+            }
+          }
+        },
+        {
+          "name": "BALURGHAT (DAKSHIN DINAJPUR)",
+          "passed": true,
+          "details": {
+            "input": "balurghat mouza 5 map",
+            "got": {
+              "block": "BALURGHAT",
+              "dist": "DAKSHIN DINAJPUR",
+              "mouza": "5"
+            },
+            "expected": {
+              "block": "BALURGHAT",
+              "dist": "DAKSHIN DINAJPUR",
+              "mouza": "5"
+            }
+          }
+        },
+        {
+          "name": "SILIGURI (DARJEELING)",
+          "passed": true,
+          "details": {
+            "input": "siliguri mouza 10 sheet 1",
+            "got": {
+              "block": "SILIGURI TOWN",
+              "dist": "DARJEELING",
+              "mouza": "10"
+            },
+            "expected": {
+              "block": "SILIGURI TOWN",
+              "dist": "DARJEELING",
+              "mouza": "10"
+            }
+          }
+        },
+        {
+          "name": "MALDA / ENGLISHBAZAR (MALDA)",
+          "passed": true,
+          "details": {
+            "input": "englishbazar mouza 25 map",
+            "got": {
+              "block": "ENGLISHBAZAR",
+              "dist": "MALDA",
+              "mouza": "25"
+            },
+            "expected": {
+              "block": "ENGLISHBAZAR",
+              "dist": "MALDA",
+              "mouza": "25"
+            }
+          }
+        },
+        {
+          "name": "COOCH BEHAR (COOCH BEHAR)",
+          "passed": true,
+          "details": {
+            "input": "mathabhanga 1 mouza 12 map",
+            "got": {
+              "block": "MATHABANGA - I",
+              "dist": "Cooch Behar",
+              "mouza": "12"
+            },
+            "expected": {
+              "block": "MATHABANGA - I",
+              "dist": "COOCH BEHAR",
+              "mouza": "12"
+            }
+          }
+        },
+        {
+          "name": "ALIPURDUAR (ALIPURDUAR)",
+          "passed": true,
+          "details": {
+            "input": "alipurduar 1 mouza 8 map",
+            "got": {
+              "block": "ALIPURDUAR-1",
+              "dist": "Alipurduar",
+              "mouza": "8"
+            },
+            "expected": {
+              "block": "ALIPURDUAR-1",
+              "dist": "ALIPURDUAR",
+              "mouza": "8"
+            }
+          }
+        },
+        {
+          "name": "JALPAIGURI (JALPAIGURI)",
+          "passed": true,
+          "details": {
+            "input": "jalpaiguri sadar mouza 3 map",
+            "got": {
+              "block": "JALPAIGURI SADAR",
+              "dist": "Jalpaiguri",
+              "mouza": "3"
+            },
+            "expected": {
+              "block": "JALPAIGURI",
+              "dist": "JALPAIGURI",
+              "mouza": "3"
+            }
+          }
+        },
+        {
+          "name": "KALIMPONG (KALIMPONG)",
+          "passed": true,
+          "details": {
+            "input": "কালিম্পং মৌজা ৪ নকশা",
+            "got": {
+              "block": "KALIMPONG-I",
+              "dist": "Kalimpong",
+              "mouza": "4"
+            },
+            "expected": {
+              "block": "KALIMPONG - I",
+              "dist": "KALIMPONG",
+              "mouza": "4"
+            }
+          }
+        },
+        {
+          "name": "BOLPUR (BIRBHUM)",
+          "passed": true,
+          "details": {
+            "input": "বীরভূম bolpur jl 45 mouza map",
+            "got": {
+              "block": "BOLPUR",
+              "dist": "Birbhum",
+              "mouza": "45"
+            },
+            "expected": {
+              "block": "BOLPUR",
+              "dist": "BIRBHUM",
+              "mouza": "45"
+            }
+          }
+        },
+        {
+          "name": "KHAYRASOL (BIRBHUM)",
+          "passed": true,
+          "details": {
+            "input": "Khayrasol 34 mouza map",
+            "got": {
+              "block": "KHAYRASOL",
+              "dist": "BIRBHUM",
+              "mouza": "34"
+            },
+            "expected": {
+              "block": "KHAYRASOL",
+              "dist": "BIRBHUM",
+              "mouza": "34"
+            }
+          }
+        },
+        {
+          "name": "RAINA (PURBA BARDHAMAN)",
+          "passed": true,
+          "details": {
+            "input": "বর্ধমান রায়না হিজলনা মৌজার ম্যাপ",
+            "got": {
+              "block": "RAINA-I",
+              "dist": "Bardhaman",
+              "mouza": "হিজলনা"
+            },
+            "expected": {
+              "block": "RAINA - I",
+              "dist": "PURBA BARDHAMAN",
+              "mouza": "হিজলনা"
+            }
+          }
+        },
+        {
+          "name": "ASANSOL (PASCHIM BARDHAMAN)",
+          "passed": true,
+          "details": {
+            "input": "asansol mouza 15 map",
+            "got": {
+              "block": "ASANSOLE",
+              "dist": "PASCHIM BARDHAMAN",
+              "mouza": "15"
+            },
+            "expected": {
+              "block": "ASANSOLE",
+              "dist": "PASCHIM BARDHAMAN",
+              "mouza": "15"
+            }
+          }
+        },
+        {
+          "name": "DURGAPUR (PASCHIM BARDHAMAN)",
+          "passed": true,
+          "details": {
+            "input": "durgapur mouza 22 map",
+            "got": {
+              "block": "FARIDPUR-DURGAPUR",
+              "dist": "PASCHIM BARDHAMAN",
+              "mouza": "22"
+            },
+            "expected": {
+              "block": "FARIDPUR-DURGAPUR",
+              "dist": "PASCHIM BARDHAMAN",
+              "mouza": "22"
+            }
+          }
+        },
+        {
+          "name": "ONDA (BANKURA)",
+          "passed": true,
+          "details": {
+            "input": "বাঁকুড়া ওন্দা মৌজা ১২ নকশা",
+            "got": {
+              "block": "ONDA",
+              "dist": "Bankura",
+              "mouza": "12"
+            },
+            "expected": {
+              "block": "ONDA",
+              "dist": "BANKURA",
+              "mouza": "12"
+            }
+          }
+        },
+        {
+          "name": "PURULIA (PURULIA)",
+          "passed": true,
+          "details": {
+            "input": "পুরুলিয়া মৌজা ৭ ম্যাপ",
+            "got": {
+              "block": "PURULIA-I",
+              "dist": "Purulia",
+              "mouza": "7"
+            },
+            "expected": {
+              "block": "PURULIA - I",
+              "dist": "PURULIA",
+              "mouza": "7"
+            }
+          }
+        },
+        {
+          "name": "RANAGHAT (NADIA)",
+          "passed": true,
+          "details": {
+            "input": "নদীয়া রানাঘাট মৌজা ৪২ নকশা",
+            "got": {
+              "block": "RANAGHAT - I",
+              "dist": "Nadia",
+              "mouza": "42"
+            },
+            "expected": {
+              "block": "RANAGHAT - I",
+              "dist": "NADIA",
+              "mouza": "42"
+            }
+          }
+        },
+        {
+          "name": "KRISHNAGAR (NADIA)",
+          "passed": true,
+          "details": {
+            "input": "কৃষ্ণনগর ১ মৌজা ১৫ ম্যাপ",
+            "got": {
+              "block": "KRISHNANAGAR - I",
+              "dist": "NADIA",
+              "mouza": "15"
+            },
+            "expected": {
+              "block": "KRISHNANAGAR - I",
+              "dist": "NADIA",
+              "mouza": "15"
+            }
+          }
+        },
+        {
+          "name": "BERHAMPORE (MURSHIDABAD)",
+          "passed": true,
+          "details": {
+            "input": "মুর্শিদাবাদ বহরমপুর মৌজা ৯ ম্যাপ",
+            "got": {
+              "block": "BERHAMPUR SADAR",
+              "dist": "Murshidabad",
+              "mouza": "9"
+            },
+            "expected": {
+              "block": "BERHAMPUR SADAR",
+              "dist": "MURSHIDABAD",
+              "mouza": "9"
+            }
+          }
+        },
+        {
+          "name": "ULUBERIA (HOWRAH)",
+          "passed": true,
+          "details": {
+            "input": "হাওড়া উলুবেড়িয়া মৌজা ৫ নকশা",
+            "got": {
+              "block": "ULUBERIA-I",
+              "dist": "Howrah",
+              "mouza": "5"
+            },
+            "expected": {
+              "block": "ULUBERIA-I",
+              "dist": "HOWRAH",
+              "mouza": "5"
+            }
+          }
+        },
+        {
+          "name": "ARAMBAGH (HOOGHLY)",
+          "passed": true,
+          "details": {
+            "input": "হুগলী আরামবাগ মৌজা ২০ ম্যাপ",
+            "got": {
+              "block": "ARAMBAGH",
+              "dist": "Hooghly",
+              "mouza": "20"
+            },
+            "expected": {
+              "block": "ARAMBAGH",
+              "dist": "HOOGHLY",
+              "mouza": "20"
+            }
+          }
+        },
+        {
+          "name": "BARASAT (NORTH 24 PARGANAS)",
+          "passed": true,
+          "details": {
+            "input": "উত্তর ২৪ পরগনা বারাসাত মৌজা ৩ ম্যাপ",
+            "got": {
+              "block": "BARASAT-1",
+              "dist": "North 24 Parganas",
+              "mouza": "3"
+            },
+            "expected": {
+              "block": "BARASAT-1",
+              "dist": "NORTH 24 PARGANAS",
+              "mouza": "3"
+            }
+          }
+        },
+        {
+          "name": "BARUIPUR (SOUTH 24 PARGANAS)",
+          "passed": true,
+          "details": {
+            "input": "দক্ষিণ ২৪ পরগনা বারুইপুর মৌজা ১১ ম্যাপ",
+            "got": {
+              "block": "BARUIPUR",
+              "dist": "South 24 Parganas",
+              "mouza": "11"
+            },
+            "expected": {
+              "block": "BARUIPUR",
+              "dist": "SOUTH 24 PARGANAS",
+              "mouza": "11"
+            }
+          }
+        },
+        {
+          "name": "JHARGRAM (JHARGRAM)",
+          "passed": true,
+          "details": {
+            "input": "ঝাড়গ্রাম মৌজা ১৮ নকশা",
+            "got": {
+              "block": "JHARGRAM",
+              "dist": "Jhargram",
+              "mouza": "18"
+            },
+            "expected": {
+              "block": "JHARGRAM",
+              "dist": "JHARGRAM",
+              "mouza": "18"
+            }
+          }
+        },
+        {
+          "name": "TAMLUK (PURBA MEDINIPUR)",
+          "passed": true,
+          "details": {
+            "input": "পূর্ব মেদিনীপুর তমলুক মৌজা ২৫ ম্যাপ",
+            "got": {
+              "block": "TAMLUK-1",
+              "dist": "Purba Medinipur",
+              "mouza": "25"
+            },
+            "expected": {
+              "block": "TAMLUK",
+              "dist": "PURBA MEDINIPUR",
+              "mouza": "25"
+            }
+          }
+        },
+        {
+          "name": "CONTAI (PURBA MEDINIPUR)",
+          "passed": true,
+          "details": {
+            "input": "কাঁথি মৌজা ৩০ নকশা",
+            "got": {
+              "block": "CONTAI-1",
+              "dist": "PURBA MEDINIPUR",
+              "mouza": "30"
+            },
+            "expected": {
+              "block": "CONTAI-1",
+              "dist": "PURBA MEDINIPUR",
+              "mouza": "30"
+            }
+          }
+        },
+        {
+          "name": "HALDIA (PURBA MEDINIPUR)",
+          "passed": true,
+          "details": {
+            "input": "হলদিয়া মৌজা ১৫ ম্যাপ",
+            "got": {
+              "block": "SUTAHATA-1",
+              "dist": "PURBA MEDINIPUR",
+              "mouza": "15"
+            },
+            "expected": {
+              "block": "SUTAHATA-1",
+              "dist": "PURBA MEDINIPUR",
+              "mouza": "15"
+            }
+          }
+        },
+        {
+          "name": "PINGLA (PASCHIM MEDINIPUR)",
+          "passed": true,
+          "details": {
+            "input": "পিংলা ১৪ মৌজার নকশা",
+            "got": {
+              "block": "PINGLA",
+              "dist": "PASCHIM MEDINIPUR",
+              "mouza": "14"
+            },
+            "expected": {
+              "block": "PINGLA",
+              "dist": "PASCHIM MEDINIPUR",
+              "mouza": "14"
+            }
+          }
+        },
+        {
+          "name": "SABANG (PASCHIM MEDINIPUR)",
+          "passed": true,
+          "details": {
+            "input": "সবং মৌজা ৮ ম্যাপ",
+            "got": {
+              "block": "SABANG",
+              "dist": "PASCHIM MEDINIPUR",
+              "mouza": "8"
+            },
+            "expected": {
+              "block": "SABANG",
+              "dist": "PASCHIM MEDINIPUR",
+              "mouza": "8"
+            }
+          }
+        },
+        {
+          "name": "DEBRA (PASCHIM MEDINIPUR)",
+          "passed": true,
+          "details": {
+            "input": "ডেবরা মৌজা ২১ নকশা",
+            "got": {
+              "block": "DEBRA",
+              "dist": "PASCHIM MEDINIPUR",
+              "mouza": "21"
+            },
+            "expected": {
+              "block": "DEBRA",
+              "dist": "PASCHIM MEDINIPUR",
+              "mouza": "21"
+            }
+          }
+        },
+        {
+          "name": "GHATAL (PASCHIM MEDINIPUR)",
+          "passed": true,
+          "details": {
+            "input": "ঘাটাল মৌজা ১০ ম্যাপ",
+            "got": {
+              "block": "GHATAL",
+              "dist": "PASCHIM MEDINIPUR",
+              "mouza": "10"
+            },
+            "expected": {
+              "block": "GHATAL",
+              "dist": "PASCHIM MEDINIPUR",
+              "mouza": "10"
+            }
+          }
+        }
+      ]
+    },
+    "Edge_Cases_And_Filters": {
+      "total": 10,
+      "passed": 10,
+      "failed": 0,
+      "tests": [
+        {
+          "name": "Missing Block with Explicit District (Smart Prompt)",
+          "passed": true,
+          "details": {
+            "input": "mouza map dakhin dinajpur 2",
+            "parsed": {
+              "type": "cadastral_mouza_map",
+              "districtName": "Dakshin Dinajpur",
+              "blockName": null,
+              "mouzaQuery": "2",
+              "sheetNo": null,
+              "explicitSheet": false,
+              "targetPlot": null,
+              "isMouzaMap": true,
+              "rawText": "mouza map dakhin dinajpur 2"
+            }
+          }
+        },
+        {
+          "name": "Specific Sheet Request (শিট ২)",
+          "passed": true,
+          "details": {
+            "input": "পিংলা ১৪ মৌজা শিট ২",
+            "parsed": {
+              "type": "cadastral_mouza_map",
+              "districtName": "PASCHIM MEDINIPUR",
+              "blockName": "PINGLA",
+              "mouzaQuery": "14",
+              "sheetNo": "2",
+              "explicitSheet": true,
+              "targetPlot": null,
+              "isMouzaMap": true,
+              "rawText": "পিংলা ১৪ মৌজা শিট ২"
+            }
+          }
+        },
+        {
+          "name": "Specific Sheet Request (Sheet 1)",
+          "passed": true,
+          "details": {
+            "input": "mouza map pingla 14 sheet 1",
+            "parsed": {
+              "type": "cadastral_mouza_map",
+              "districtName": "PASCHIM MEDINIPUR",
+              "blockName": "PINGLA",
+              "mouzaQuery": "14",
+              "sheetNo": "1",
+              "explicitSheet": true,
+              "targetPlot": null,
+              "isMouzaMap": true,
+              "rawText": "mouza map pingla 14 sheet 1"
+            }
+          }
+        },
+        {
+          "name": "Target Plot Request (দাগ নং ২৭৬)",
+          "passed": true,
+          "details": {
+            "input": "পিংলা ১৪ মৌজা দাগ ২৭৬",
+            "parsed": {
+              "type": "cadastral_mouza_map",
+              "districtName": "PASCHIM MEDINIPUR",
+              "blockName": "PINGLA",
+              "mouzaQuery": "14",
+              "sheetNo": null,
+              "explicitSheet": false,
+              "targetPlot": "276",
+              "isMouzaMap": true,
+              "rawText": "পিংলা ১৪ মৌজা দাগ ২৭৬"
+            }
+          }
+        },
+        {
+          "name": "Plot Request in English (plot 276)",
+          "passed": true,
+          "details": {
+            "input": "pingla jl 14 plot 276 map",
+            "parsed": {
+              "type": "cadastral_mouza_map",
+              "districtName": "PASCHIM MEDINIPUR",
+              "blockName": "PINGLA",
+              "mouzaQuery": "14",
+              "sheetNo": null,
+              "explicitSheet": false,
+              "targetPlot": "276",
+              "isMouzaMap": true,
+              "rawText": "pingla jl 14 plot 276 map"
+            }
+          }
+        },
+        {
+          "name": "Signed PLM Certified Application Number",
+          "passed": true,
+          "details": {
+            "input": "PLM20261016022085",
+            "parsed": {
+              "type": "signed_plm",
+              "appliNo": "PLM20261016022085",
+              "rawText": "PLM20261016022085"
+            }
+          }
+        },
+        {
+          "name": "Signed PLM inside Bengali text",
+          "passed": true,
+          "details": {
+            "input": "আমার PLM20261016022085 নম্বর নকশার কপিটা দাও",
+            "parsed": {
+              "type": "signed_plm",
+              "appliNo": "PLM20261016022085",
+              "rawText": "আমার PLM20261016022085 নম্বর নকশার কপিটা দাও"
+            }
+          }
+        },
+        {
+          "name": "Completely Unspecified (Safe Defaults to Home Location)",
+          "passed": true,
+          "details": {
+            "input": "মৌজা ম্যাপ ১৪",
+            "parsed": {
+              "type": "cadastral_mouza_map",
+              "districtName": "Paschim Medinipur",
+              "blockName": "Pingla",
+              "mouzaQuery": "14",
+              "sheetNo": null,
+              "explicitSheet": false,
+              "targetPlot": null,
+              "isMouzaMap": true,
+              "rawText": "মৌজা ম্যাপ ১৪"
+            }
+          }
+        },
+        {
+          "name": "Conversational Greeting / Casual Query (Should NOT trigger Map)",
+          "passed": true,
+          "details": {
+            "input": "কেমন আছো? তোমার সেই মৌজার খবর কি?",
+            "isMapResult": false
+          }
+        },
+        {
+          "name": "Casual Query asking process (Should NOT trigger Map)",
+          "passed": true,
+          "details": {
+            "input": "মৌজা ম্যাপ কিভাবে ডাউনলোড করতে হয়?",
+            "isMapResult": false
+          }
+        }
+      ]
+    },
+    "Live_Banglarbhumi_Resolution": {
+      "total": 14,
+      "passed": 14,
+      "failed": 0,
+      "tests": [
+        {
+          "name": "North Bengal (Dakshin Dinajpur) - Block: HILI, JL: 18",
+          "passed": true,
+          "details": {
+            "queried": {
+              "dist": "DAKSHIN DINAJPUR",
+              "block": "HILI",
+              "mouza": "18"
+            },
+            "resolved": {
+              "dcode": "17",
+              "bcode": "02_NEW",
+              "mcode": "018",
+              "jl": "18",
+              "mouzaName": "[ 018 ] Agra"
+            }
+          }
+        },
+        {
+          "name": "North Bengal (Malda) - Block: ENGLISHBAZAR, JL: 25",
+          "passed": true,
+          "details": {
+            "queried": {
+              "dist": "MALDA",
+              "block": "ENGLISHBAZAR",
+              "mouza": "25"
+            },
+            "resolved": {
+              "dcode": "09",
+              "bcode": "12_NEW",
+              "mcode": "025",
+              "jl": "25",
+              "mouzaName": "[ 025 ] NOGHARIA"
+            }
+          }
+        },
+        {
+          "name": "Western Rarh (Birbhum) - Block: KHAYRASOL, JL: 34",
+          "passed": true,
+          "details": {
+            "queried": {
+              "dist": "BIRBHUM",
+              "block": "KHAYRASOL",
+              "mouza": "34"
+            },
+            "resolved": {
+              "dcode": "03",
+              "bcode": "19_NEW",
+              "mcode": "034",
+              "jl": "34",
+              "mouzaName": "[ 034 ] CHANDIDASPUR"
+            }
+          }
+        },
+        {
+          "name": "Western Rarh (Birbhum Bolpur) - Block: BOLPUR, JL: 45",
+          "passed": true,
+          "details": {
+            "queried": {
+              "dist": "BIRBHUM",
+              "block": "BOLPUR",
+              "mouza": "45"
+            },
+            "resolved": {
+              "dcode": "03",
+              "bcode": "11_NEW",
+              "mcode": "045",
+              "jl": "45",
+              "mouzaName": "[ 045 ] BISHNU KHANDA"
+            }
+          }
+        },
+        {
+          "name": "Western Rarh (Bankura) - Block: ONDA, JL: 12",
+          "passed": true,
+          "details": {
+            "queried": {
+              "dist": "BANKURA",
+              "block": "ONDA",
+              "mouza": "12"
+            },
+            "resolved": {
+              "dcode": "01",
+              "bcode": "08_NEW",
+              "mcode": "012",
+              "jl": "12",
+              "mouzaName": "[ 012 ] kokilpur"
+            }
+          }
+        },
+        {
+          "name": "Burdwan Region (Purba Bardhaman) - Block: RAINA - I, JL: 8",
+          "passed": true,
+          "details": {
+            "queried": {
+              "dist": "PURBA BARDHAMAN",
+              "block": "RAINA - I",
+              "mouza": "8"
+            },
+            "resolved": {
+              "dcode": "02",
+              "bcode": "05_NEW",
+              "mcode": "008",
+              "jl": "8",
+              "mouzaName": "[ 008 ] CHOTO KOYRAPUR"
+            }
+          }
+        },
+        {
+          "name": "Central Bengal (Nadia) - Block: RANAGHAT - I, JL: 14",
+          "passed": true,
+          "details": {
+            "queried": {
+              "dist": "NADIA",
+              "block": "RANAGHAT - I",
+              "mouza": "14"
+            },
+            "resolved": {
+              "dcode": "13",
+              "bcode": "14_NEW",
+              "mcode": "014",
+              "jl": "14",
+              "mouzaName": "[ 014 ] Uttar Para"
+            }
+          }
+        },
+        {
+          "name": "Central Bengal (Murshidabad) - Block: BERHAMPUR SADAR, JL: 10",
+          "passed": true,
+          "details": {
+            "queried": {
+              "dist": "MURSHIDABAD",
+              "block": "BERHAMPUR SADAR",
+              "mouza": "10"
+            },
+            "resolved": {
+              "dcode": "12",
+              "bcode": "03_NEW",
+              "mcode": "010",
+              "jl": "10",
+              "mouzaName": "[ 010 ] Raniswar"
+            }
+          }
+        },
+        {
+          "name": "Hooghly Basin (Hooghly) - Block: ARAMBAGH, JL: 15",
+          "passed": true,
+          "details": {
+            "queried": {
+              "dist": "HOOGHLY",
+              "block": "ARAMBAGH",
+              "mouza": "15"
+            },
+            "resolved": {
+              "dcode": "06",
+              "bcode": "15_NEW",
+              "mcode": "015",
+              "jl": "15",
+              "mouzaName": "[ 015 ] Donggabathan             "
+            }
+          }
+        },
+        {
+          "name": "Lower Gangetic (Howrah) - Block: ULUBERIA-I, JL: 5",
+          "passed": true,
+          "details": {
+            "queried": {
+              "dist": "HOWRAH",
+              "block": "ULUBERIA-I",
+              "mouza": "5"
+            },
+            "resolved": {
+              "dcode": "05",
+              "bcode": "12_NEW",
+              "mcode": "005",
+              "jl": "5",
+              "mouzaName": "[ 005 ] Abhirampur"
+            }
+          }
+        },
+        {
+          "name": "Coastal South (Purba Medinipur) - Block: TAMLUK, JL: 20",
+          "passed": true,
+          "details": {
+            "queried": {
+              "dist": "PURBA MEDINIPUR",
+              "block": "TAMLUK",
+              "mouza": "20"
+            },
+            "resolved": {
+              "dcode": "11",
+              "bcode": "08_NEW",
+              "mcode": "020",
+              "jl": "20",
+              "mouzaName": "[ 020 ] Buraree"
+            }
+          }
+        },
+        {
+          "name": "South Medinipur (Paschim Medinipur Pingla) - Block: PINGLA, JL: 4",
+          "passed": true,
+          "details": {
+            "queried": {
+              "dist": "PASCHIM MEDINIPUR",
+              "block": "PINGLA",
+              "mouza": "4"
+            },
+            "resolved": {
+              "dcode": "10",
+              "bcode": "16_NEW",
+              "mcode": "004",
+              "jl": "4",
+              "mouzaName": "[ 004 ] Sahara"
+            }
+          }
+        },
+        {
+          "name": "South Medinipur (Paschim Medinipur Pingla JL 14) - Block: PINGLA, JL: 14",
+          "passed": true,
+          "details": {
+            "queried": {
+              "dist": "PASCHIM MEDINIPUR",
+              "block": "PINGLA",
+              "mouza": "14"
+            },
+            "resolved": {
+              "dcode": "10",
+              "bcode": "16_NEW",
+              "mcode": "014",
+              "jl": "14",
+              "mouzaName": "[ 014 ] Tegeria"
+            }
+          }
+        },
+        {
+          "name": "South Medinipur (Paschim Medinipur Sabang) - Block: SABANG, JL: 150",
+          "passed": true,
+          "details": {
+            "queried": {
+              "dist": "PASCHIM MEDINIPUR",
+              "block": "SABANG",
+              "mouza": "150"
+            },
+            "resolved": {
+              "dcode": "10",
+              "bcode": "17_NEW",
+              "mcode": "150",
+              "jl": "150",
+              "mouzaName": "[ 150 ] Bhisindipur Patna"
+            }
+          }
+        }
+      ]
+    },
+    "Vector_Map_Pipeline": {
+      "total": 2,
+      "passed": 0,
+      "failed": 2,
+      "tests": [
+        {
+          "name": "Render 100% Fit Single Sheet Ultra-HD PDF (Sheet 1)",
+          "passed": null,
+          "details": {
+            "path": null,
+            "size": 0
+          }
+        },
+        {
+          "name": "Render 100% Fit Single Sheet Ultra-HD PDF (Sheet 2)",
+          "passed": null,
+          "details": {
+            "path": null,
+            "size": 0
+          }
+        }
+      ]
+    }
+  }
+}
